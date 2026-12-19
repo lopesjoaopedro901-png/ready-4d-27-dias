@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep this single 21-step experience on the index route with client-safe quiz data and pure diagnostic helpers in src/lib; the product requires in-memory answers and no backend or payment integration.
+- Define the sports palette and typography as semantic tokens in src/styles.css so all quiz screens remain visually consistent.
